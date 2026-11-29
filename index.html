@@ -150,6 +150,20 @@ h2 em,.chapter-items a[aria-current],.chapter-items a[aria-current]:hover,.chapt
 .actions{background:#253551;color:#fff;padding:0}.action-grid{gap:0}.action-grid a,.action-grid a+a,.action-grid a:not(.resident-primary),.action-grid a.resident-primary{position:relative;background:transparent;color:white;border:0;border-radius:0;box-shadow:none;transform:none;padding:.85rem 3.6rem .85rem 1.1rem;min-height:85px}.action-grid a+a,.action-grid a+a:not(.resident-primary){border-inline-start:1px solid #637189}.action-grid a span:not(.disc),.action-grid a:not(.resident-primary) span{color:#e0e0db}.action-grid a strong{color:#fff}.action-grid a .resident-arrow,.action-grid a:not(.resident-primary) .resident-arrow{font-family:Arial,sans-serif;font-variant-emoji:text;position:absolute;right:1.1rem;top:50%;translate:0 -50%;font-size:1.5rem;line-height:1;color:#dcece8;transition:transform .3s var(--ease)}.action-grid a:hover,.action-grid a:focus-visible,.action-grid a.resident-primary:hover,.action-grid a.resident-primary:focus-visible,.action-grid a:not(.resident-primary):hover,.action-grid a:not(.resident-primary):focus-visible{background:#354863;color:#fff;padding-left:1.1rem;box-shadow:none;transform:none}.action-grid a:hover .resident-arrow,.action-grid a:focus-visible .resident-arrow{transform:translateX(4px)}.action-grid a:focus-visible{outline:2px solid #dcece8;outline-offset:-3px}
 .hero-canvas .hero-gallery .hero-slide img{filter:contrast(1.055) saturate(.96);image-rendering:auto}.hero-canvas .hero-gallery .hero-full img{filter:contrast(1.045) saturate(.96)}
 @media(max-width:760px){.action-grid a,.action-grid a+a,.action-grid a:not(.resident-primary),.action-grid a.resident-primary,.action-grid a:hover,.action-grid a:focus-visible,.action-grid a.resident-primary:hover,.action-grid a.resident-primary:focus-visible,.action-grid a:not(.resident-primary):hover,.action-grid a:not(.resident-primary):focus-visible{padding:.65rem 2.5rem .65rem .12rem;min-height:62px;border-inline-start:0}.action-grid a+a,.action-grid a+a:not(.resident-primary){border-top:1px solid #637189}.action-grid a .resident-arrow,.action-grid a:not(.resident-primary) .resident-arrow{right:.35rem;font-size:1.35rem}}
+
+/* Keep the photography clean. The editorial layer sits beside the image plane. */
+.hero-canvas .hero-stage::after,.hero-canvas .hero-gallery::after{content:none;display:none}
+.hero-canvas .hero-gallery .hero-slide img,.hero-canvas .hero-gallery .hero-full img{filter:none;object-fit:contain;object-position:right center}
+.hero-canvas .hero-gallery-bar{background:none;text-shadow:none}
+.hero-canvas .hero-copy{position:relative;isolation:isolate;z-index:4;max-width:min(34vw,460px)}
+.hero-canvas .hero-copy h1{position:relative;letter-spacing:-.055em}
+.hero-canvas .hero-gallery-bar>span{background:#e0e0db;padding:.28rem .5rem}
+@media(max-width:760px){
+  .hero-canvas .hero-gallery .hero-slide img,.hero-canvas .hero-gallery .hero-full img{object-position:center}
+  .hero-canvas .hero-copy{max-width:none;border-top:0;padding-top:1.1rem}
+  .hero-canvas .hero-gallery-bar{background:#e0e0db}
+  .hero-canvas .hero-gallery-bar>span{padding:0}
+}
 </style>
 </head>
 <body>
