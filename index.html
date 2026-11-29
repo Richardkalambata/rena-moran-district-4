@@ -164,6 +164,20 @@ h2 em,.chapter-items a[aria-current],.chapter-items a[aria-current]:hover,.chapt
   .hero-canvas .hero-gallery-bar{background:#e0e0db}
   .hero-canvas .hero-gallery-bar>span{padding:0}
 }
+
+/* Use spacing to group actions, and reserve emphasis for interaction. */
+.hero-canvas .hero-copy h1,.hero-canvas .hero-copy h1 em{color:#253551}
+.actions{padding:.65rem 0}.action-grid{gap:clamp(.45rem,1.8vw,1.65rem)}
+.action-grid a,.action-grid a+a,.action-grid a+a:not(.resident-primary){border:0;border-radius:5px;min-height:76px}
+.action-grid a .resident-arrow,.action-grid a:not(.resident-primary) .resident-arrow{color:#e0e0db}
+.action-grid a:hover,.action-grid a:focus-visible,.action-grid a.resident-primary:hover,.action-grid a.resident-primary:focus-visible,.action-grid a:not(.resident-primary):hover,.action-grid a:not(.resident-primary):focus-visible{background:#354863}
+.action-grid a:hover strong,.action-grid a:focus-visible strong{text-decoration:none}
+@media(max-width:760px){
+  .actions{padding:.5rem 0}.action-grid{gap:.3rem}
+  .action-grid a,.action-grid a+a,.action-grid a+a:not(.resident-primary),.action-grid a:not(.resident-primary),.action-grid a.resident-primary,.action-grid a:hover,.action-grid a:focus-visible,.action-grid a.resident-primary:hover,.action-grid a.resident-primary:focus-visible,.action-grid a:not(.resident-primary):hover,.action-grid a:not(.resident-primary):focus-visible{border:0;padding:.64rem 2.7rem .64rem .48rem;min-height:60px}
+  .action-grid a .resident-arrow,.action-grid a:not(.resident-primary) .resident-arrow{right:.55rem}
+  .chapter-items a{border:0}.chapter-items a:hover,.chapter-items a:focus-visible{background:#e9f1ec}
+}
 </style>
 </head>
 <body>
